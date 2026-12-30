@@ -8,7 +8,7 @@ An independent Telegram Desktop client inspired by Apple Liquid Glass.
 
 `Windows` · `C++ / Qt` · `Beta in preparation`
 
-[English](#about) · [Русский](#о-проекте)
+**English** · [Русский](README.ru.md)
 
 </div>
 
@@ -34,28 +34,8 @@ The first public beta is in preparation. No downloadable builds are available ye
 
 Performance, stability and interface polish remain ongoing areas of development.
 
-## О проекте
-
-LucidGram — независимая модификация Telegram Desktop для Windows с интерфейсом, вдохновлённым Apple Liquid Glass.
-
-В основе проекта — минимализм, полупрозрачные панели, плавные анимации и единый визуальный стиль. Цель LucidGram — сохранить привычные возможности Telegram, переосмыслив внешний вид десктопного клиента.
-
-### Особенности
-
-- Стеклянные панели, мягкое размытие и многослойные материалы.
-- Плавные переходы и анимации интерфейса.
-- Светлое и тёмное оформление.
-- Поддержка пользовательских обоев.
-- Нативное приложение на C++ и Qt.
-
-### Состояние проекта
-
-Первая публичная бета готовится. Сборки пока недоступны для скачивания. После предрелизной проверки здесь появятся релизы и соответствующие исходники.
-
-## Credits / Благодарности
+## Credits
 
 Based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop).
 
 LucidGram is an independent, unofficial project. It is not affiliated with Telegram or Apple.
-
-LucidGram — независимый неофициальный проект, не связанный с Telegram или Apple.
